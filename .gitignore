@@ -1,0 +1,5 @@
+.venv/*
+.env
+data/controle_v2.sqlite3
+data/controle.sqlite3
+data/empresas_ce.csv
